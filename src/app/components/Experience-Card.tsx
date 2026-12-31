@@ -5,9 +5,10 @@ type Props = {
   title: string;
   org: string;
   body?: string;
+  links?: { label: string; href: string }[];
 };
 
-export default function ExperienceCard({ date, dateColor, title, org, body }: Props) {
+export default function ExperienceCard({ date, dateColor, title, org, body, links }: Props) {
   return (
     <div className="flex flex-wrap items-baseline gap-x-6 gap-y-1.5 border-t border-[#1d1834] py-4">
       <span
@@ -21,6 +22,21 @@ export default function ExperienceCard({ date, dateColor, title, org, body }: Pr
         <span className="text-[15.5px] text-[#8f82b0]">{org}</span>
         {body && (
           <p className="mt-2 text-[16px] leading-[1.7] text-[#ddd6fe] [text-wrap:pretty]">{body}</p>
+        )}
+        {links && (
+          <div className="mt-2 flex flex-wrap gap-4 text-[13.5px] font-medium leading-none">
+            {links.map((link) => (
+              <a
+                key={link.href}
+                href={link.href}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-[#f9a8d4] transition-opacity hover:opacity-75"
+              >
+                {link.label} ↗
+              </a>
+            ))}
+          </div>
         )}
       </div>
     </div>

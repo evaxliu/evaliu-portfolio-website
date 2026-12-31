@@ -68,7 +68,7 @@ const projects: {
   },
   {
     name: "Rice Thoughts",
-    description: "Blog platform for a writer's essays on life and current events",
+    description: "Full-stack blog platform that suggests related articles by meaning",
     color: "#f9a8d4",
     iconTitle: "opinion pieces",
     icon: <Icon><path d="M12 20h9" /><path d="M16.4 3.6a2.1 2.1 0 0 1 3 3L7.4 18.6a2 2 0 0 1-.86.5l-2.87.84a.5.5 0 0 1-.62-.62l.84-2.87a2 2 0 0 1 .5-.86z" /></Icon>,
@@ -87,7 +87,7 @@ const projects: {
   },
   {
     name: "Find Your Needs",
-    description: "iOS app mapping free food, hygiene, and library spots in Seattle",
+    description: "iOS and Android app mapping food, hygiene, and library resources in Seattle",
     color: "#86efac",
     iconTitle: "resources nearby",
     icon: <Icon><path d="M20 10c0 5-5.54 10.2-7.4 11.8a1 1 0 0 1-1.2 0C9.54 20.2 4 15 4 10a8 8 0 0 1 16 0" /><circle cx="12" cy="10" r="3" /></Icon>,
@@ -118,17 +118,34 @@ export default function Experience() {
         <SectionHeader title="Experience" color="#c4b5fd" />
         <div className="flex w-full max-w-[640px] flex-col px-1">
           <ExperienceCard
-            date="Jun 2026 – Present"
-            dateColor="#c4b5fd"
-            title="Contract Software Engineer"
+            date="Jun 2026 – Dec 2026"
+            title="Software Engineer Contract"
             org="Z&V Home Construction"
-            body="Designed, built, and launched the company's Next.js website end to end, from requirements through deployment, SEO, and ongoing support."
+            body="Replaced the company's Wix site with a custom Next.js application, roughly tripling daily traffic within two weeks of launch and reaching an 11.6% search click-through rate. Sole developer, covering deployment, SEO, and ongoing updates."
           />
+          <ExperienceCard date="Oct 2024 – Jun 2026" title="Barista" org="Atulea Matcha" />
           <ExperienceCard
             date="Jul 2022 – Jan 2025"
             title="Software Engineer"
             org="CRBM @ UW"
-            body="Led a team building a browser-based computational-biology modeling editor, and co-authored an Oxford Bioinformatics paper on a VSCode extension with 7,000+ downloads."
+            body="Led a 3-person team building a browser-based biology modeling editor in React and TypeScript, with no backend and zero server costs. Also built features for the VSCode Antimony extension (7,000+ downloads) and co-authored an Oxford Bioinformatics paper on it."
+          />
+        </div>
+      </Section>
+
+      <Section id="open-source">
+        <SectionHeader title="Open Source" color="#fde68a" />
+        <div className="flex w-full max-w-[640px] flex-col px-1">
+          <ExperienceCard
+            date="Dec 2026"
+            dateColor="#fde68a"
+            title="Contributor"
+            org="Dreamshift (formerly Taskdesk)"
+            body="Fixed inbox search previews that hid the matched word behind long URLs, with a regression test. Also documented two missing dependencies that broke tests for WSL contributors."
+            links={[
+              { label: "PR #5314", href: "https://github.com/dreamshiftdev/dreamshift/pull/5314" },
+              { label: "PR #4491", href: "https://github.com/dreamshiftdev/dreamshift/pull/4491" },
+            ]}
           />
         </div>
       </Section>
