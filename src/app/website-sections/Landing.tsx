@@ -2,7 +2,18 @@ import Image from "next/image";
 import Link from "next/link";
 import SocialButton from "../components/Social-Button";
 
-const SKILLS = ["React", "TypeScript", "Next.js", "Python", "HTML/CSS"];
+const SKILLS = [
+  "TypeScript",
+  "JavaScript",
+  "Python",
+  "SQL",
+  "HTML/CSS",
+  "Next.js",
+  "React",
+  "FastAPI",
+  "PostgreSQL",
+  "Git",
+];
 
 export default function Landing() {
   return (
